@@ -5,7 +5,7 @@ cmake_minimum_required(VERSION 3.10)
 project(cpp_projects)
 
 # Set C++ standard
-set(CMAKE_CXX_STANDARD 11)
+set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
 SET(PROJECT_ROOT ${CMAKE_SOURCE_DIR})
 
@@ -24,5 +24,8 @@ ELSE ()
     MESSAGE("-- BuildType:          Debug")
 ENDIF ()
 
-add_subdirectory(v1)
-add_subdirectory(v3)
+add_subdirectory(memory_pool/v1)
+add_subdirectory(memory_pool/v3)
+
+add_subdirectory(coroutine-lib)
+add_subdirectory(test)
