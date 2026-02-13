@@ -119,7 +119,6 @@ struct HttpClient::Impl {
             return;
         }
 
-        //c++14支持 初始化捕获
         executor->Post([this, req, cb = std::move(cb)]() mutable {
            HttpResponse resp = Do(req);
            cb(std::move(resp));
